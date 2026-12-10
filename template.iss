@@ -74,7 +74,7 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 
 [Files]
 #define PublishDir "C:\Users\jebbidan youtube\my_coding_stuff\vscode_projects\c#\pally-file-paste\pallyFilePaste.Desktop\bin\Release\net10.0\win-x64\publish"
-; the output directory
+; your compiled/published program directory
 
 ; Include everything in the publish directory
 Source: "{#PublishDir}\*"; DestDir: "{app}"
