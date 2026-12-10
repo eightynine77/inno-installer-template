@@ -53,8 +53,10 @@ SolidCompression=yes
 WizardStyle=modern
 
 [Messages]
-WelcomeLabel1=welcome to pally file paste setup v{#MyAppVersion}
-WelcomeLabel2=this wizard will install pally file paste v{#MyAppVersion} on your computer 
+#define installerName "pally file paste"
+WelcomeLabel1=welcome to {#installerName} setup v{#MyAppVersion}
+WelcomeLabel2=this wizard will install {#installerName} v{#MyAppVersion} on your computer 
+; your installer's welcome screen and its texts
 
 [Languages]
 Name: "english"; MessagesFile: "compiler:Default.isl"
@@ -64,6 +66,7 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 
 [Files]
 #define PublishDir "C:\Users\jebbidan youtube\my_coding_stuff\vscode_projects\c#\pally-file-paste\pallyFilePaste.Desktop\bin\Release\net10.0\win-x64\publish"
+; the output directory
 
 ; Include everything in the publish directory
 Source: "{#PublishDir}\*"; DestDir: "{app}"
