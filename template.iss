@@ -46,6 +46,8 @@ OutputBaseFilename=pallyFilePaste_v1.2.1-64bit-windows
 ; change the version number if you have to
 
 SetupIconFile=C:\Users\jebbidan youtube\my_coding_stuff\vscode_projects\c#\pally-file-paste\pallyFilePaste\Assets\PallyPasteFile_desktopIcon.ico
+; your installer's icon
+
 Compression=lzma
 SolidCompression=yes
 WizardStyle=modern
