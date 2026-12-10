@@ -34,11 +34,19 @@ WizardSmallImageFile=C:\Users\jebbidan youtube\my_coding_stuff\vscode_projects\c
 DefaultDirName={autopf}\{#MyAppName}
 UninstallDisplayIcon="{app}\{#MyAppExeName}"
 DisableProgramGroupPage=yes
+
+; your installer's license page.
 LicenseFile=C:\Users\jebbidan youtube\my_coding_stuff\LICENSE-AGPLv3.txt
+
+; your installer reminder page. supports both .txt and .rtf file. 
+; if you don't want to use this, either comment this out or delete it.
 InfoBeforeFile=C:\Users\jebbidan youtube\my_coding_stuff\dotnet install reminder.rtf
+
 ; Remove the following line to run in administrative install mode (install for all users.)
 PrivilegesRequired=lowest
+
 PrivilegesRequiredOverridesAllowed=dialog
+; the output folder where your compiled installer is located
 OutputDir=C:\Users\jebbidan youtube\my_coding_stuff\my_installer
 
 OutputBaseFilename=pallyFilePaste_v1.2.1-64bit-windows
