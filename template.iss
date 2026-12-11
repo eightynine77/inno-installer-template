@@ -24,6 +24,10 @@ ArchitecturesAllowed=x64os
 ArchitecturesInstallIn64BitMode=x64os
 ; comment out both ArchitecturesInstallIn64BitMode and ArchitecturesAllowed if you want this installer to be 32-bit
 
+; #define installerArchitecture = "32bit"
+; use this if you want to have it in OutputBaseFilename and `#define PublishDir`'s directory path
+; note: change this from "32bit" to "64-bit" if you want both different filename and diffirenet compiled program directory.
+
 DisableWelcomePage=no
 WizardImageFile=C:\Users\jebbidan youtube\my_coding_stuff\vscode_projects\c#\pally-file-paste\pallyFilePaste\Assets\PallyPasteFile_installer_bigimage.png
 WizardSmallImageFile=C:\Users\jebbidan youtube\my_coding_stuff\vscode_projects\c#\pally-file-paste\pallyFilePaste\Assets\PallyPasteFile_installer_smallimage.png
